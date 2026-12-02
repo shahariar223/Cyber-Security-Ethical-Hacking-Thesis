@@ -49,7 +49,7 @@ A comprehensive Cyber Security & Ethical Hacking thesis covering practical and t
 
 The complete thesis is available in the following PDF:
 
-**[Cyber Security & Ethical Hacking Thesis](./Cyber-Security-Ethical-Hacking-Thesis.pdf)**
+**[Cyber Security & Ethical Hacking Thesis](Thesis%20Paper.pdf)**
 
 ## 🏆 Certificate
 
