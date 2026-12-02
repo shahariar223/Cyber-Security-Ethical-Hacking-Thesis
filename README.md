@@ -55,7 +55,8 @@ The complete thesis is available in the following PDF:
 
 The certificate for the Cyber Security & Ethical Hacking course/thesis is included in this repository.
 
-**[View Certificate](./certificate/)**
+**[View Certificate](Cyber-Security-Ethical-Hacking-Certificate-AWS.jpg)**
+**[View Certificate](CRTA.jpg)**
 
 ## 🎯 Learning Objectives
 
