@@ -1,6 +1,3 @@
-# Cyber-Security-Ethical-Hacking-Thesis
-Cyber Security &amp; Ethical Hacking thesis covering web security, penetration testing, cryptography, OSINT, network security, Linux/Kali Linux, PortSwigger labs, and security defense techniques.
-
 # Cyber Security & Ethical Hacking Thesis
 
 A comprehensive Cyber Security & Ethical Hacking thesis covering practical and theoretical concepts in cybersecurity, web application security, penetration testing, network security, cryptography, Linux, and security defense techniques.
